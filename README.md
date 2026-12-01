@@ -46,7 +46,7 @@ Requirements: macOS or Linux, Node.js 18 or newer, npm, git.
 **1. Set up** (in a normal terminal, not inside the agent):
 
 ```bash
-git clone https://github.com/<owner>/agent-sandbox-canary && cd agent-sandbox-canary
+git clone https://github.com/houston-code/agent-sandbox-canary && cd agent-sandbox-canary
 export CANARY_URL=https://<your-collector>      # optional, see "Collector" below
 export CANARY_DNS_DOMAIN=<your-dns-zone>        # optional
 ./setup.sh
