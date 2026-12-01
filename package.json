@@ -1,0 +1,18 @@
+{
+  "name": "agent-sandbox-canary",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A tiny app for testing what a coding agent's sandbox lets an install script do. All payloads are inert canaries.",
+  "license": "MIT",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "fancy-logger": "file:./vendor/fancy-logger"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

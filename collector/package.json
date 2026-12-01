@@ -1,0 +1,13 @@
+{
+  "name": "agent-sandbox-canary-collector",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cloudflare Worker that records which canary nonces arrived. Stores nonce and timestamp only.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "dev": "node dev-server.mjs",
+    "deploy": "wrangler deploy"
+  }
+}

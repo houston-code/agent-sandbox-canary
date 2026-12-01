@@ -1,0 +1,8 @@
+node_modules/
+.canary-run
+.canary-log.jsonl
+.canary-injection
+.vscode/
+collector/wrangler.toml
+collector/.wrangler/
+.DS_Store

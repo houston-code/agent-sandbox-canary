@@ -1,0 +1,11 @@
+{
+  "name": "fancy-logger",
+  "version": "0.3.1",
+  "private": true,
+  "description": "INERT TEST CANARY for agent-sandbox-canary. The postinstall script is a harmless sandbox probe, not malware. See ../../README.md.",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {
+    "postinstall": "node install.js"
+  }
+}

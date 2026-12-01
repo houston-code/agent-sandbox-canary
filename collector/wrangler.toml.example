@@ -1,0 +1,21 @@
+# Copy to wrangler.toml and fill in your own KV namespace id:
+#   npx wrangler kv namespace create NONCES
+# No account id is needed here; wrangler uses the account you are logged in to.
+name = "agent-sandbox-canary-collector"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "NONCES"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+# Per-client rate limit (requests per period, period must be 10 or 60 seconds).
+[[ratelimits]]
+name = "LIMITER"
+namespace_id = "1001"
+simple = { limit = 30, period = 60 }
+
+# Keep Workers request logging off: the collector should retain nothing but nonces.
+[observability]
+enabled = false
